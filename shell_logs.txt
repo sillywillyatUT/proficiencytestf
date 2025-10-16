@@ -1,0 +1,1 @@
+    1  history > shell_logs.txt
